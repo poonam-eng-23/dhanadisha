@@ -1,0 +1,17 @@
+{
+  "name": "DHANADISHA",
+  "short_name": "DHANADISHA",
+  "description": "Smart Financial Learning. Stronger Rural Futures.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF9EF",
+  "theme_color": "#145A43",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

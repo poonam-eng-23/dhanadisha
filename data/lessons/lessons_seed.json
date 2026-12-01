@@ -1,0 +1,701 @@
+{
+  "modules": [
+    {
+      "slug": "basics-money-management",
+      "order_index": 1,
+      "icon_name": "Coins",
+      "title_en": "Basics of Money Management",
+      "title_kn": "ಹಣ ನಿರ್ವಹಣೆಯ ಮೂಲಭೂತ ಅಂಶಗಳು",
+      "description_en": "Understand needs vs wants, cash tracking, and daily rural money habits.",
+      "description_kn": "ಅಗತ್ಯ ಮತ್ತು ಆಸೆಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ, ಹಣದ ಲೆಕ್ಕ ಮತ್ತು ದೈನಂದಿನ ಅಭ್ಯಾಸಗಳನ್ನು ಕಲಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "basics-money-management",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Needs vs Wants & Tracking Every Rupee",
+            "intro": "Knowing where your money goes is the first step to keeping more of your hard-earned harvest income.",
+            "objectives": [
+              "Separate essential family needs from optional wants",
+              "Keep a simple daily income and expense record",
+              "Avoid running out of cash before the next harvest"
+            ],
+            "explanation": "Every household receives money in different ways—crop sales, daily wages, or dairy income. Needs are items you cannot skip, such as food grains, medicines, children's school fees, and seeds. Wants are extra items that can wait until there is a surplus. Writing down daily spending helps prevent small cash leaks.",
+            "advanced_note": "Track fixed monthly obligations separately from variable seasonal cashflows so you can compute your true monthly burn rate and reserve ratio.",
+            "rural_example": "Basavaraj earns ₹1,200/week from milk sales and spends ₹150/day on snacks and small items without noticing. After writing expenses for 2 weeks, he trims ₹400/week and saves ₹1,600 a month for school books.",
+            "diagram_steps": ["Total Income Earned", "Pay Needs First (Food, Health, Seeds)", "Set Aside 10% Savings", "Spend Remainder on Planned Wants"],
+            "terms": [
+              {"term": "Need", "definition": "Essential spending required for survival, health, education, or earning livelihood."},
+              {"term": "Want", "definition": "Optional purchase that can wait when cash is tight."},
+              {"term": "Cash Surplus", "definition": "Money left after paying all essential expenses."}
+            ],
+            "practical_example": "Weekly Milk Income ₹1,500 − Essential Groceries ₹900 − Savings ₹200 = ₹400 flexible household balance.",
+            "takeaways": [
+              "Pay essential needs and small savings before optional spending.",
+              "A simple notebook or DHANADISHA Smart Budget stops silent cash leaks."
+            ]
+          },
+          "content_kn": {
+            "title": "ಅಗತ್ಯಗಳು ಮತ್ತು ಆಸೆಗಳು ಹಾಗೂ ಪ್ರತಿ ರೂಪಾಯಿಯ ಲೆಕ್ಕ",
+            "intro": "ನಿಮ್ಮ ಕಷ್ಟದ ಸಂಪಾದನೆ ಎಲ್ಲಿ ಖರ್ಚಾಗುತ್ತಿದೆ ಎಂದು ತಿಳಿಯುವುದು ಹಣ ಉಳಿಸುವ ಮೊದಲ ಹೆಜ್ಜೆಯಾಗಿದೆ.",
+            "objectives": [
+              "ಕುಟುಂಬದ ಅಗತ್ಯಗಳು ಮತ್ತು ಐಚ್ಛಿಕ ಆಸೆಗಳ ನಡುವಿನ ವ್ಯತ್ಯಾಸ ತಿಳಿಯುವುದು",
+              "ದೈನಂದಿನ ಆದಾಯ ಮತ್ತು ಖರ್ಚಿನ ಸರಳ ಲೆಕ್ಕ ಇಡುವುದು",
+              "ಮುಂದಿನ ಸುಗ್ಗಿಯವರೆಗೆ ಹಣ ಕೊರತೆಯಾಗದಂತೆ ಯೋಜಿಸುವುದು"
+            ],
+            "explanation": "ಪ್ರತಿ ಕುಟುಂಬಕ್ಕೆ ಬೆಳೆ ಮಾರಾಟ, ಕೂಲಿ ಅಥವಾ ಹಾಲು ಮಾರಾಟದಿಂದ ಆದಾಯ ಬರುತ್ತದೆ. ಆಹಾರ, ಔಷಧಿ, ಶಾಲಾ ಶುಲ್ಕ ಮತ್ತು ಬೀಜಗಳು ಅಗತ್ಯ ಖರ್ಚುಗಳು. ಉಳಿದ ಹೆಚ್ಚುವರಿ ವಸ್ತುಗಳನ್ನು ಹಣ ಉಳಿದಾಗ ಮಾತ್ರ ಖರೀದಿಸಬೇಕು.",
+            "advanced_note": "ಸ್ಥಿರ ತಿಂಗಳ ಖರ್ಚುಗಳನ್ನು ಋತುಮಾನದ ಕೃಷಿ ವೆಚ್ಚಗಳಿಂದ ಬೇರ್ಪಡಿಸಿ ನಿಜವಾದ ಉಳಿತಾಯ ಪ್ರಮಾಣವನ್ನು ಅಳೆಯಿರಿ.",
+            "rural_example": "ಬಸವರಾಜ್ ವಾರಕ್ಕೆ ₹1,200 ಹಾಲು ಮಾರಾಟದಿಂದ ಗಳಿಸುತ್ತಾರೆ. ಸಣ್ಣ ಖರ್ಚುಗಳನ್ನು ಬರೆದಿಟ್ಟ ನಂತರ ವಾರಕ್ಕೆ ₹400 ಉಳಿಸಿ ತಿಂಗಳಿಗೆ ₹1,600 ಶಾಲಾ ಪುಸ್ತಕಗಳಿಗೆ ಉಳಿಸಿದರು.",
+            "diagram_steps": ["ಒಟ್ಟು ಆದಾಯ", "ಮೊದಲು ಅಗತ್ಯ ಖರ್ಚು (ಆಹಾರ, ಔಷಧ, ಬೀಜ)", "10% ಉಳಿತಾಯ", "ಉಳಿದ ಹಣದಲ್ಲಿ ಯೋಜಿತ ಖರ್ಚು"],
+            "terms": [
+              {"term": "ಅಗತ್ಯ (Need)", "definition": "ಜೀವನ, ಆರೋಗ್ಯ ಮತ್ತು ಕೃಷಿಗೆ ತಪ್ಪದೆ ಬೇಕಾದ ಖರ್ಚು."},
+              {"term": "ಆಸೆ (Want)", "definition": "ಹಣ ಕಡಿಮೆಯಿದ್ದಾಗ ಮುಂದೂಡಬಹುದಾದ ಖರ್ಚು."}
+            ],
+            "practical_example": "ವಾರದ ಹಾಲಿನ ಆದಾಯ ₹1,500 − ಅಗತ್ಯ ದಿನಸಿ ₹900 − ಉಳಿತಾಯ ₹200 = ₹400 ಕೈಯಲ್ಲಿ ಉಳಿದ ಹಣ.",
+            "takeaways": [
+              "ಮೊದಲು ಅಗತ್ಯ ಖರ್ಚು ಮತ್ತು ಉಳಿತಾಯಕ್ಕೆ ಹಣ ತೆಗೆದಿಡಿ.",
+              "ಪ್ರತಿ ದಿನದ ಖರ್ಚನ್ನು ಬರೆದಿಡುವುದರಿಂದ ಹಣ ಪೋಲಾಗುವುದು ತಪ್ಪುತ್ತದೆ."
+            ]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "Which of the following is an essential 'Need' for a farming household?",
+              "question_kn": "ರೈತ ಕುಟುಂಬಕ್ಕೆ ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ಅತ್ಯಗತ್ಯ ಖರ್ಚು (Need)?",
+              "options_en": ["Seeds for sowing", "New festival decorative lights", "Expensive phone ringtone plan"],
+              "options_kn": ["ಬಿತ್ತನೆ ಬೀಜಗಳು", "ಹಬ್ಬದ ಅಲಂಕಾರಿಕ ದೀಪಗಳು", "ದುಬಾರಿ ಫೋನ್ ರಿಂಗ್‌ಟೋನ್"],
+              "correct_index": 0,
+              "explanation_en": "Seeds are essential for earning crop income, whereas decorative items are optional wants.",
+              "explanation_kn": "ಬೆಳೆ ಬೆಳೆಯಲು ಮತ್ತು ಆದಾಯ ಗಳಿಸಲು ಬಿತ್ತನೆ ಬೀಜಗಳು ಅತ್ಯಗತ್ಯ."
+            },
+            {
+              "question_en": "What is the best habit when you receive weekly cash from dairy or wages?",
+              "question_kn": "ಹಾಲು ಅಥವಾ ಕೂಲಿಯಿಂದ ವಾರದ ಹಣ ಬಂದಾಗ ಉತ್ತಮ ಅಭ್ಯಾಸ ಯಾವುದು?",
+              "options_en": ["Spend everything on market day", "Write down income and set aside small savings first", "Hide all receipts"],
+              "options_kn": ["ಸಂತೆಯ ದಿನವೇ ಎಲ್ಲಾ ಖರ್ಚು ಮಾಡುವುದು", "ಆದಾಯ ಬರೆದಿಟ್ಟು ಮೊದಲು ಸಣ್ಣ ಉಳಿತಾಯ ತೆಗೆದಿಡುವುದು", "ಲೆಕ್ಕ ಇಡದಿರುವುದು"],
+              "correct_index": 1,
+              "explanation_en": "Recording income and saving a small portion first protects the family against shortages.",
+              "explanation_kn": "ಆದಾಯ ಬರೆದಿಟ್ಟು ಮೊದಲು ಸಣ್ಣ ಉಳಿತಾಯ ಮಾಡುವುದರಿಂದ ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ ಸಿಗುತ್ತದೆ."
+            }
+          ]
+        },
+        {
+          "slug": "basics-money-management-simple",
+          "level": "Beginner",
+          "is_remedial": true,
+          "content_en": {
+            "title": "Simple 3-Jar Rule for Household Money",
+            "intro": "A super-easy way to divide cash without complex math.",
+            "objectives": ["Use 3 simple jars or envelopes for money"],
+            "explanation": "Imagine 3 boxes when cash comes home: Box 1 for Food & Health, Box 2 for Seeds & Farming, and Box 3 for Future Savings. Never take from Box 3 unless there is a true emergency.",
+            "rural_example": "Lakshmi keeps ₹100 from every ₹1,000 wage in her Emergency Box. In 5 months, she has ₹2,000 ready without borrowing.",
+            "diagram_steps": ["Cash Comes In", "Box 1: Home Food", "Box 2: Farm Inputs", "Box 3: Emergency Savings"],
+            "terms": [{"term": "Emergency Box", "definition": "Savings kept strictly for unexpected illness or urgent needs."}],
+            "practical_example": "Out of ₹1,000: ₹600 Home + ₹300 Farm + ₹100 Emergency.",
+            "takeaways": ["Divide money as soon as you earn it."]
+          },
+          "content_kn": {
+            "title": "ಮನೆ ಹಣಕ್ಕಾಗಿ ಸರಳ 3-ಡಬ್ಬಿ ನಿಯಮ",
+            "intro": "ಕಷ್ಟದ ಲೆಕ್ಕವಿಲ್ಲದೆ ಹಣವನ್ನು ಹಂಚುವ ಅತ್ಯಂತ ಸುಲಭ ವಿಧಾನ.",
+            "objectives": ["ಹಣವನ್ನು 3 ಸರಳ ಭಾಗಗಳಾಗಿ ವಿಂಗಡಿಸುವುದು"],
+            "explanation": "ಹಣ ಮನೆಗೆ ಬಂದ ತಕ್ಷಣ 3 ಭಾಗ ಮಾಡಿ: 1) ಮನೆ ಆಹಾರ ಮತ್ತು ಆರೋಗ್ಯ, 2) ಕೃಷಿ ಬೀಜ ಮತ್ತು ಗೊಬ್ಬರ, 3) ಭವಿಷ್ಯದ ತುರ್ತು ಉಳಿತಾಯ.",
+            "rural_example": "ಲಕ್ಷ್ಮಿ ಪ್ರತಿ ₹1,000 ಕೂಲಿಯಲ್ಲಿ ₹100 ತುರ್ತು ಡಬ್ಬಿಯಲ್ಲಿ ಇಡುತ್ತಾರೆ. 5 ತಿಂಗಳಲ್ಲಿ ಸಾಲವಿಲ್ಲದೆ ₹2,000 ಉಳಿತಾಯವಾಯಿತು.",
+            "diagram_steps": ["ಹಣ ಬಂತು", "ಭಾಗ 1: ಮನೆ ಖರ್ಚು", "ಭಾಗ 2: ಕೃಷಿ ಖರ್ಚು", "ಭಾಗ 3: ತುರ್ತು ಉಳಿತಾಯ"],
+            "terms": [{"term": "ತುರ್ತು ಉಳಿತಾಯ", "definition": "ಅನಾರೋಗ್ಯ ಅಥವಾ ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ಮಾತ್ರ ಬಳಸುವ ಹಣ."}],
+            "practical_example": "₹1,000 ರಲ್ಲಿ: ₹600 ಮನೆ + ₹300 ಕೃಷಿ + ₹100 ತುರ್ತು ನಿಧಿ.",
+            "takeaways": ["ಹಣ ಬಂದ ತಕ್ಷಣ ಮೂರು ಭಾಗ ಮಾಡಿ ಇಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "In the 3-Box rule, when should you spend from Box 3 (Emergency Savings)?",
+              "question_kn": "3-ಡಬ್ಬಿ ನಿಯಮದಲ್ಲಿ ತುರ್ತು ಉಳಿತಾಯ ಹಣವನ್ನು ಯಾವಾಗ ಬಳಸಬೇಕು?",
+              "options_en": ["Only during real emergencies like illness", "Every weekend for snacks"],
+              "options_kn": ["ಅನಾರೋಗ್ಯದಂತಹ ನಿಜವಾದ ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ಮಾತ್ರ", "ಪ್ರತಿ ವಾರ ತಿಂಡಿಗಾಗಿ"],
+              "correct_index": 0,
+              "explanation_en": "Emergency savings protect you when unexpected troubles hit.",
+              "explanation_kn": "ತುರ್ತು ಉಳಿತಾಯವು ಅನಿರೀಕ್ಷಿತ ತೊಂದರೆ ಬಂದಾಗ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "banking-awareness",
+      "order_index": 2,
+      "icon_name": "Landmark",
+      "title_en": "Banking Awareness",
+      "title_kn": "ಬ್ಯಾಂಕಿಂಗ್ ಜಾಗೃತಿ",
+      "description_en": "Learn savings accounts, passbooks, ATMs, debit cards, and safe bank visits.",
+      "description_kn": "ಉಳಿತಾಯ ಖಾತೆ, ಪಾಸ್‌ಬುಕ್, ಎಟಿಎಂ, ಡೆಬಿಟ್ ಕಾರ್ಡ್ ಮತ್ತು ಸುರಕ್ಷಿತ ಬ್ಯಾಂಕ್ ವ್ಯವಹಾರ ಕಲಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "banking-savings-account",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Savings Account, Passbook & Debit Card",
+            "intro": "A bank account keeps your money safe and lets government subsidies reach you directly.",
+            "objectives": [
+              "Understand how a savings account and passbook work",
+              "Learn safe ATM and debit card habits",
+              "Distinguish between bank accounts and cash at home"
+            ],
+            "explanation": "A savings account holds your money securely in a bank. Your passbook records every deposit and withdrawal—always update it regularly. An ATM or RuPay debit card lets you withdraw cash without waiting in a long teller line, but you must keep your 4-digit ATM PIN secret.",
+            "rural_example": "When PM-KISAN support is transferred via DBT (Direct Benefit Transfer), it goes straight into your Aadhaar-linked bank account without middlemen.",
+            "diagram_steps": ["Open Account with Aadhaar/KYC", "Update Passbook Regularly", "Receive Direct Subsidies & Crop Payments", "Withdraw Safely via Branch or ATM"],
+            "terms": [
+              {"term": "Passbook", "definition": "A printed bank booklet showing all deposits, withdrawals, and current balance."},
+              {"term": "ATM PIN", "definition": "Secret 4-digit number used only by you at an ATM machine."}
+            ],
+            "practical_example": "Depositing ₹5,000 in a savings account at 3% annual interest earns about ₹150 in a year while staying safe.",
+            "takeaways": [
+              "Check your passbook or SMS alerts after every deposit or withdrawal.",
+              "Never write your ATM PIN on the card or share it with helpers."
+            ]
+          },
+          "content_kn": {
+            "title": "ಉಳಿತಾಯ ಖಾತೆ, ಪಾಸ್‌ಬುಕ್ ಮತ್ತು ಡೆಬಿಟ್ ಕಾರ್ಡ್",
+            "intro": "ಬ್ಯಾಂಕ್ ಖಾತೆ ನಿಮ್ಮ ಹಣವನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡುತ್ತದೆ ಮತ್ತು ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿಗಳು ನೇರವಾಗಿ ತಲುಪಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+            "objectives": ["ಉಳಿತಾಯ ಖಾತೆ ಮತ್ತು ಪಾಸ್‌ಬುಕ್ ಬಳಕೆ ತಿಳಿಯುವುದು", "ಸುರಕ್ಷಿತ ಎಟಿಎಂ ಬಳಕೆ ಕಲಿಯುವುದು"],
+            "explanation": "ಉಳಿತಾಯ ಖಾತೆಯಲ್ಲಿ ಹಣ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತದೆ. ಪಾಸ್‌ಬುಕ್‌ನಲ್ಲಿ ಪ್ರತಿ ಜಮೆ ಮತ್ತು ಖರ್ಚಿನ ವಿವರ ಮುದ್ರಿತವಾಗುತ್ತದೆ. ಎಟಿಎಂ ಕಾರ್ಡ್ ಬಳಸುವಾಗ ನಿಮ್ಮ 4-ಅಂಕಿಯ PIN ಅನ್ನು ಯಾರಿಗೂ ಹೇಳಬೇಡಿ.",
+            "rural_example": "PM-KISAN ಹಣ ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲದೆ ನೇರವಾಗಿ ಆಧಾರ್ ಲಿಂಕ್ ಆದ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆಯಾಗುತ್ತದೆ.",
+            "diagram_steps": ["KYC ಯೊಂದಿಗೆ ಖಾತೆ ತೆರೆಯಿರಿ", "ಪಾಸ್‌ಬುಕ್ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ", "ನೇರ ಸರ್ಕಾರಿ ಸಬ್ಸಿಡಿ ಪಡೆಯಿರಿ", "ಸುರಕ್ಷಿತವಾಗಿ ಹಣ ತೆಗೆಯಿರಿ"],
+            "terms": [
+              {"term": "ಪಾಸ್‌ಬುಕ್", "definition": "ಖಾತೆಯ ಎಲ್ಲಾ ವ್ಯವಹಾರಗಳನ್ನು ತೋರಿಸುವ ಬ್ಯಾಂಕ್ ಪುಸ್ತಕ."},
+              {"term": "ATM PIN", "definition": "ಎಟಿಎಂ ಯಂತ್ರದಲ್ಲಿ ಮಾತ್ರ ಬಳಸುವ ರಹಸ್ಯ 4 ಅಂಕಿಗಳ ಸಂಖ್ಯೆ."}
+            ],
+            "practical_example": "₹5,000 ಬ್ಯಾಂಕ್ ಖಾತೆಯಲ್ಲಿಟ್ಟರೆ ಹಣ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತದೆ ಮತ್ತು ವಾರ್ಷಿಕ ಬಡ್ಡಿಯೂ ಸಿಗುತ್ತದೆ.",
+            "takeaways": ["ನಿಯಮಿತವಾಗಿ ಪಾಸ್‌ಬುಕ್ ಮುದ್ರಿಸಿ ಪರಿಶೀಲಿಸಿ.", "ATM PIN ಕಾರ್ಡ್ ಮೇಲೆ ಬರೆಯಬೇಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "Why should you update your bank passbook regularly?",
+              "question_kn": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಅನ್ನು ನಿಯಮಿತವಾಗಿ ಏಕೆ ಅಪ್‌ಡೇಟ್ ಮಾಡಬೇಕು?",
+              "options_en": ["To verify all deposits, subsidies, and withdrawals", "To increase ATM cash limit", "To change bank branch"],
+              "options_kn": ["ಎಲ್ಲಾ ಜಮೆ, ಸಬ್ಸಿಡಿ ಮತ್ತು ಹಣ ತೆಗೆದ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಲು", "ಎಟಿಎಂ ಮಿತಿ ಹೆಚ್ಚಿಸಲು", "ಶಾಖೆ ಬದಲಾಯಿಸಲು"],
+              "correct_index": 0,
+              "explanation_en": "Updating your passbook ensures every transaction and subsidy credit is accurate.",
+              "explanation_kn": "ಪಾಸ್‌ಬುಕ್ ಅಪ್‌ಡೇಟ್ ಮಾಡುವುದರಿಂದ ಪ್ರತಿ ವ್ಯವಹಾರವನ್ನು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಬಹುದು."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "savings-emergency-funds",
+      "order_index": 3,
+      "icon_name": "PiggyBank",
+      "title_en": "Savings and Emergency Funds",
+      "title_kn": "ಉಳಿತಾಯ ಮತ್ತು ತುರ್ತು ನಿಧಿ",
+      "description_en": "Build regular saving habits and protect your family from unexpected shocks.",
+      "description_kn": "ನಿಯಮಿತ ಉಳಿತಾಯ ಅಭ್ಯಾಸ ಬೆಳೆಸಿ ಅನಿರೀಕ್ಷಿತ ಆಪತ್ತುಗಳಿಂದ ಕುಟುಂಬವನ್ನು ರಕ್ಷಿಸಿ.",
+      "lessons": [
+        {
+          "slug": "savings-emergency-funds",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Why Emergency Savings Save You From High-Interest Debt",
+            "intro": "Unexpected events happen—having a separate emergency fund prevents panic borrowing.",
+            "objectives": ["Understand emergency funds vs regular savings goals", "Start small with consistent weekly saving"],
+            "explanation": "An emergency fund is strictly for surprises like hospital bills, sudden livestock illness, or urgent pump repairs. If you save ₹150 every week, in one year you have ₹7,800 ready—so you don't need to borrow ₹7,800 at 3% per month interest.",
+            "rural_example": "When Mahesh's borewell motor needed ₹4,500 repair before harvest, his emergency fund covered it immediately without delaying irrigation.",
+            "diagram_steps": ["Choose Weekly Target (e.g. ₹150)", "Keep Separate From Daily Cash", "Build 2–3 Months Essential Buffer", "Refill After Any Emergency"],
+            "terms": [{"term": "Emergency Fund", "definition": "Cash reserve held specifically for urgent unforeseen events."}],
+            "practical_example": "₹200 saved per week × 52 weeks = ₹10,400 emergency buffer in 1 year.",
+            "takeaways": ["Consistency matters more than starting with a huge amount."]
+          },
+          "content_kn": {
+            "title": "ತುರ್ತು ಉಳಿತಾಯವು ಹೆಚ್ಚಿನ ಬಡ್ಡಿ ಸಾಲದಿಂದ ಹೇಗೆ ರಕ್ಷಿಸುತ್ತದೆ",
+            "intro": "ಅನಿರೀಕ್ಷಿತ ಖರ್ಚು ಬಂದಾಗ ತುರ್ತು ನಿಧಿ ನಿಮ್ಮನ್ನು ದುಬಾರಿ ಸಾಲದಿಂದ ಕಾಪಾಡುತ್ತದೆ.",
+            "objectives": ["ತುರ್ತು ನಿಧಿಯ ಮಹತ್ವ ತಿಳಿಯುವುದು", "ವಾರದ ಸಣ್ಣ ಉಳಿತಾಯ ಪ್ರಾರಂಭಿಸುವುದು"],
+            "explanation": "ತುರ್ತು ನಿಧಿ ಎಂದರೆ ಆಸ್ಪತ್ರೆ ಖರ್ಚು, ಪಂಪ್ ದುರಸ್ತಿ ಅಥವಾ ಬೆಳೆ ತುರ್ತು ಪರಿಸ್ಥಿತಿಗೆ ಮಾತ್ರ ಮೀಸಲಿಟ್ಟ ಹಣ. ವಾರಕ್ಕೆ ₹150 ಉಳಿಸಿದರೂ ವರ್ಷಕ್ಕೆ ₹7,800 ಸಿದ್ಧವಾಗುತ್ತದೆ.",
+            "rural_example": "ಮಹೇಶ್ ಅವರ ಬೋರ್‌ವೆಲ್ ಮೋಟಾರ್ ಕೆಟ್ಟಾಗ, ಅವರ ತುರ್ತು ಉಳಿತಾಯದಿಂದ ₹4,500 ತಕ್ಷಣ ಪಾವತಿಸಿ ಬೆಳೆ ಉಳಿಸಿಕೊಂಡರು.",
+            "diagram_steps": ["ವಾರದ ಗುರಿ ನಿಗದಿಪಡಿಸಿ (₹150)", "ದಿನನಿತ್ಯದ ಹಣದಿಂದ ಬೇರೆ ಇಡಿ", "2-3 ತಿಂಗಳ ಅಗತ್ಯ ನಿಧಿ ಬೆಳೆಸಿ", "ಬಳಸಿದ ನಂತರ ಮತ್ತೆ ತುಂಬಿ"],
+            "terms": [{"term": "ತುರ್ತು ನಿಧಿ", "definition": "ಅನಿರೀಕ್ಷಿತ ತುರ್ತು ಖರ್ಚಿಗೆ ಮಾತ್ರ ಇಡುವ ಸುರಕ್ಷಿತ ಹಣ."}],
+            "practical_example": "ವಾರಕ್ಕೆ ₹200 × 52 ವಾರಗಳು = ವರ್ಷಕ್ಕೆ ₹10,400 ತುರ್ತು ನಿಧಿ.",
+            "takeaways": ["ದೊಡ್ಡ ಮೊತ್ತಕ್ಕಿಂತ ನಿಯಮಿತ ಉಳಿತಾಯ ಹೆಚ್ಚು ಮುಖ್ಯ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "If you save ₹200 every week, how much will you save in 25 weeks?",
+              "question_kn": "ನೀವು ಪ್ರತಿ ವಾರ ₹200 ಉಳಿಸಿದರೆ 25 ವಾರಗಳಲ್ಲಿ ಎಷ್ಟು ಉಳಿತಾಯವಾಗುತ್ತದೆ?",
+              "options_en": ["₹5,000", "₹2,500", "₹25,000"],
+              "options_kn": ["₹5,000", "₹2,500", "₹25,000"],
+              "correct_index": 0,
+              "explanation_en": "₹200 × 25 weeks = ₹5,000.",
+              "explanation_kn": "₹200 × 25 ವಾರಗಳು = ₹5,000."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agricultural-financial-planning",
+      "order_index": 4,
+      "icon_name": "Sprout",
+      "title_en": "Agricultural Financial Planning",
+      "title_kn": "ಕೃಷಿ ಹಣಕಾಸು ಯೋಜನೆ",
+      "description_en": "Manage crop cycles, input costs, and the waiting period before harvest income.",
+      "description_kn": "ಬೆಳೆ ಚಕ್ರ, ಕೃಷಿ ವೆಚ್ಚ ಮತ್ತು ಸುಗ್ಗಿಯ ವರೆಗಿನ ಕಾಯುವ ಅವಧಿಯ ಹಣ ನಿರ್ವಹಣೆ ಕಲಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "agricultural-financial-planning",
+          "level": "Intermediate",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Managing the 4-Month Wait Between Sowing and Harvest",
+            "intro": "Crop income arrives in big lumps, while seeds, fertiliser, and family food happen every week.",
+            "objectives": ["Separate farm business money from kitchen money", "Plan cashflow across the 4-month crop waiting period"],
+            "explanation": "Farming has uneven cashflow: you spend money in months 1–3 on seeds, fertilisers, and labour, and receive income in month 4 or 5. Always calculate the full pre-harvest cost plus 4 months of family groceries BEFORE sowing so you do not run short mid-season.",
+            "rural_example": "A paddy farmer sets aside ₹18,000 for 4 months of household groceries and ₹22,000 for field inputs from the previous Rabi harvest.",
+            "diagram_steps": ["Month 1: Sowing & Seed Cost", "Month 2–3: Fertiliser, Weeding & Family Living", "Month 4: Harvest & Sale", "Split Harvest Into Next Crop + Emergency + Home"],
+            "terms": [{"term": "Waiting Period Cashflow", "definition": "Money needed to run the farm and home between sowing and crop sale."}],
+            "practical_example": "Harvest Income ₹80,000 − Next Season Inputs ₹20,000 − Emergency ₹10,000 = ₹50,000 (₹10,000/month for 5 months).",
+            "takeaways": ["Never treat total crop sale revenue as pure profit—subtract input costs and next season reserves first."]
+          },
+          "content_kn": {
+            "title": "ಬಿತ್ತನೆಯಿಂದ ಸುಗ್ಗಿಯ ವರೆಗಿನ 4 ತಿಂಗಳ ಕಾಯುವ ಅವಧಿಯ ಯೋಜನೆ",
+            "intro": "ಬೆಳೆ ಆದಾಯ ಒಮ್ಮೆಲೆ ಬರುತ್ತದೆ, ಆದರೆ ಮನೆ ಮತ್ತು ಕೃಷಿ ಖರ್ಚು ಪ್ರತಿ ವಾರ ಇರುತ್ತದೆ.",
+            "objectives": ["ಕೃಷಿ ಖರ್ಚು ಮತ್ತು ಮನೆ ಖರ್ಚನ್ನು ಬೇರ್ಪಡಿಸುವುದು", "ಸುಗ್ಗಿಯ ಮುನ್ನ 4 ತಿಂಗಳ ನಗದು ಯೋಜನೆ ಮಾಡುವುದು"],
+            "explanation": "ಮೊದಲ 3 ತಿಂಗಳು ಬೀಜ, ಗೊಬ್ಬರ, ಕೂಲಿಗೆ ಖರ್ಚಾಗಿ, 4ನೇ ಅಥವಾ 5ನೇ ತಿಂಗಳಲ್ಲಿ ಸುಗ್ಗಿ ಹಣ ಬರುತ್ತದೆ. ಆದ್ದರಿಂದ ಬಿತ್ತನೆಗೆ ಮುನ್ನವೇ ಮನೆ ಖರ್ಚು ಮತ್ತು ಕೃಷಿ ವೆಚ್ಚದ ಅಂದಾಜು ಇರಬೇಕು.",
+            "rural_example": "ಭತ್ತದ ರೈತರು ಹಿಂದಿನ ಸುಗ್ಗಿಯಿಂದಲೇ 4 ತಿಂಗಳ ಮನೆ ಖರ್ಚಿಗೆ ₹18,000 ಮತ್ತು ಕೃಷಿ ಖರ್ಚಿಗೆ ₹22,000 ತೆಗೆದಿಟ್ಟರು.",
+            "diagram_steps": ["ತಿಂಗಳು 1: ಬಿತ್ತನೆ ವೆಚ್ಚ", "ತಿಂಗಳು 2-3: ಗೊಬ್ಬರ ಮತ್ತು ಮನೆ ಖರ್ಚು", "ತಿಂಗಳು 4: ಸುಗ್ಗಿ ಮಾರಾಟ", "ಹಣವನ್ನು 3 ಭಾಗ ಮಾಡಿ"],
+            "terms": [{"term": "ಕಾಯುವ ಅವಧಿ", "definition": "ಬಿತ್ತನೆಯಿಂದ ಬೆಳೆ ಮಾರಾಟದ ವರೆಗಿನ ಆದಾಯವಿಲ್ಲದ ತಿಂಗಳುಗಳು."}],
+            "practical_example": "ಸುಗ್ಗಿ ಹಣ ₹80,000 − ಮುಂದಿನ ಬಿತ್ತನೆ ₹20,000 − ತುರ್ತು ₹10,000 = 5 ತಿಂಗಳಿಗೆ ತಿಂಗಳಿಗೆ ₹10,000.",
+            "takeaways": ["ಒಟ್ಟು ಬೆಳೆ ಮಾರಾಟದ ಹಣವೆಲ್ಲವೂ ಲಾಭವಲ್ಲ; ಮುಂದಿನ ಬಿತ್ತನೆ ವೆಚ್ಚ ಮೊದಲು ತೆಗೆದಿಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "When harvest money of ₹1,00,000 arrives, what should you set aside first?",
+              "question_kn": "ಸುಗ್ಗಿಯಲ್ಲಿ ₹1,00,000 ಬಂದಾಗ ಮೊದಲು ಯಾವ ಹಣವನ್ನು ತೆಗೆದಿಡಬೇಕು?",
+              "options_en": ["Next season's seeds/fertilisers and emergency savings", "Luxury items only", "Nothing, spend as it comes"],
+              "options_kn": ["ಮುಂದಿನ ಬೆಳೆಯ ಬೀಜ-ಗೊಬ್ಬರ ಮತ್ತು ತುರ್ತು ಉಳಿತಾಯ", "ಐಷಾರಾಮಿ ವಸ್ತುಗಳು ಮಾತ್ರ", "ಯಾವುದೂ ಬೇಡ"],
+              "correct_index": 0,
+              "explanation_en": "Reserving next season's inputs and an emergency buffer keeps the farm self-reliant.",
+              "explanation_kn": "ಮುಂದಿನ ಬಿತ್ತನೆ ಹಣ ಮತ್ತು ತುರ್ತು ನಿಧಿ ತೆಗೆದಿಡುವುದರಿಂದ ಮುಂದಿನ ಸಾಲ ತಪ್ಪುತ್ತದೆ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "household-budgeting",
+      "order_index": 5,
+      "icon_name": "Calculator",
+      "title_en": "Household Budgeting",
+      "title_kn": "ಕುಟುಂಬ ಬಜೆಟ್",
+      "description_en": "Balance income, food, education, health, and debt repayments every month.",
+      "description_kn": "ಪ್ರತಿ ತಿಂಗಳ ಆದಾಯ, ಆಹಾರ, ಶಿಕ್ಷಣ, ಆರೋಗ್ಯ ಮತ್ತು ಸಾಲದ ಕಂತುಗಳನ್ನು ಸಮತೋಲನಗೊಳಿಸಿ.",
+      "lessons": [
+        {
+          "slug": "household-budgeting",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Building a Monthly Rural Family Budget",
+            "intro": "A budget is simply a plan for your money before you spend it.",
+            "objectives": ["List all monthly income sources", "Identify top 3 spending categories", "Keep expenses lower than income"],
+            "explanation": "Add all non-agricultural monthly income (wages, dairy, pension) plus the monthly share of seasonal farm income. Subtract food, health, school, electricity, and loan EMIs. If expenses exceed income, adjust non-essential categories first.",
+            "rural_example": "A family earning ₹14,000/month lists ₹6,000 food, ₹2,000 school, ₹1,500 utilities, ₹2,500 loan EMI = ₹12,000, leaving ₹2,000 for savings.",
+            "diagram_steps": ["Total Monthly Income", "Subtract Fixed Bills & Food", "Subtract Loan EMI", "Save Remaining Surplus"],
+            "terms": [{"term": "Remaining Balance", "definition": "Total Income minus Total Expenses."}],
+            "practical_example": "Income ₹14,000 − Expenses ₹12,000 = ₹2,000 (14.3% savings rate).",
+            "takeaways": ["Review your budget once a month in Smart Budget."]
+          },
+          "content_kn": {
+            "title": "ಮಾಸಿಕ ಗ್ರಾಮೀಣ ಕುಟುಂಬ ಬಜೆಟ್ ರಚನೆ",
+            "intro": "ಬಜೆಟ್ ಎಂದರೆ ಹಣ ಖರ್ಚು ಮಾಡುವ ಮುನ್ನವೇ ಮಾಡುವ ಸರಳ ಯೋಜನೆ.",
+            "objectives": ["ಎಲ್ಲಾ ಆದಾಯ ಮೂಲಗಳನ್ನು ಪಟ್ಟಿ ಮಾಡುವುದು", "ಖರ್ಚು ಆದಾಯಕ್ಕಿಂತ ಕಡಿಮೆ ಇರುವಂತೆ ನೋಡಿಕೊಳ್ಳುವುದು"],
+            "explanation": "ತಿಂಗಳ ಹಾಲು, ಕೂಲಿ ಮತ್ತು ಬೆಳೆ ಆದಾಯದ ಭಾಗವನ್ನು ಸೇರಿಸಿ, ಆಹಾರ, ಆರೋಗ್ಯ, ಶಾಲೆ ಮತ್ತು ಸಾಲದ ಕಂತನ್ನು ಕಳೆಯಿರಿ.",
+            "rural_example": "ತಿಂಗಳಿಗೆ ₹14,000 ಆದಾಯದಲ್ಲಿ ₹12,000 ಖರ್ಚು ಕಳೆದರೆ ₹2,000 ಉಳಿತಾಯವಾಗುತ್ತದೆ.",
+            "diagram_steps": ["ಒಟ್ಟು ತಿಂಗಳ ಆದಾಯ", "ಆಹಾರ ಮತ್ತು ಬಿಲ್ ಕಳೆಯಿರಿ", "ಸಾಲದ ಕಂತು ಕಳೆಯಿರಿ", "ಉಳಿದ ಹಣ ಉಳಿಸಿ"],
+            "terms": [{"term": "ಉಳಿದ ಹಣ", "definition": "ಒಟ್ಟು ಆದಾಯದಿಂದ ಒಟ್ಟು ಖರ್ಚನ್ನು ಕಳೆದ ನಂತರ ಉಳಿಯುವ ಮೊತ್ತ."}],
+            "practical_example": "ಆದಾಯ ₹14,000 − ಖರ್ಚು ₹12,000 = ₹2,000 ಉಳಿತಾಯ.",
+            "takeaways": ["ತಿಂಗಳಿಗೆ ಒಮ್ಮೆ Smart Budget ಪರಿಶೀಲಿಸಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "If monthly income is ₹12,000 and total expenses are ₹10,200, what is the savings percentage?",
+              "question_kn": "ತಿಂಗಳ ಆದಾಯ ₹12,000 ಮತ್ತು ಖರ್ಚು ₹10,200 ಇದ್ದರೆ ಉಳಿತಾಯದ ಶೇಕಡಾವಾರು ಎಷ್ಟು?",
+              "options_en": ["15%", "5%", "30%"],
+              "options_kn": ["15%", "5%", "30%"],
+              "correct_index": 0,
+              "explanation_en": "Remaining balance = ₹1,800. ₹1,800 / ₹12,000 × 100 = 15%.",
+              "explanation_kn": "ಉಳಿತಾಯ ₹1,800. ₹1,800 / ₹12,000 × 100 = 15%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "loans-and-credit",
+      "order_index": 6,
+      "icon_name": "Scale",
+      "title_en": "Loans and Credit",
+      "title_kn": "ಸಾಲ ಮತ್ತು ಕ್ರೆಡಿಟ್ ತಿಳುವಳಿಕೆ",
+      "description_en": "Compare bank loans vs informal lenders, secured vs unsecured credit, and documents.",
+      "description_kn": "ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಖಾಸಗಿ ಸಾಲದ ವ್ಯತ್ಯಾಸ, ಭದ್ರತಾ ಸಾಲ ಮತ್ತು ದಾಖಲೆಗಳ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "loans-and-credit",
+          "level": "Intermediate",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Formal Bank Credit vs Informal Moneylenders",
+            "intro": "Borrowing is helpful only when it increases income or protects the family at an affordable rate.",
+            "objectives": ["Compare formal institutional loans with high-cost informal debt", "Understand secured vs unsecured loans"],
+            "explanation": "Formal lenders (banks, cooperative societies, RRBs) follow RBI rules, give written receipts, and charge transparent annual interest (often 7%–14%). Informal lenders may charge 3%–5% PER MONTH (36%–60% per year!), which quickly traps families in debt.",
+            "rural_example": "Borrowing ₹40,000 at 3% per month costs ₹14,400 in interest in 1 year, whereas a 9% annual bank crop loan costs roughly ₹2,000–₹3,600.",
+            "diagram_steps": ["Check If Borrowing Is Necessary", "Compare Total Cost In LoanLens", "Read Loan Agreement & Fees", "Match EMI Date To Harvest"],
+            "terms": [
+              {"term": "Secured Loan", "definition": "Loan backed by collateral such as land, gold, or equipment."},
+              {"term": "Unsecured Loan", "definition": "Loan without collateral, usually carrying higher interest."}
+            ],
+            "practical_example": "Always multiply monthly informal rate × 12 to see the true annual rate!",
+            "takeaways": ["Borrow only what your harvest or monthly income can comfortably repay."]
+          },
+          "content_kn": {
+            "title": "ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಖಾಸಗಿ ಸಾಲಗಾರರ ವ್ಯತ್ಯಾಸ",
+            "intro": "ಕಡಿಮೆ ಬಡ್ಡಿಯಲ್ಲಿ ಮತ್ತು ಆದಾಯ ಹೆಚ್ಚಿಸುವ ಉದ್ದೇಶಕ್ಕೆ ಮಾತ್ರ ಸಾಲ ಪಡೆಯುವುದು ಸುರಕ್ಷಿತ.",
+            "objectives": ["ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಖಾಸಗಿ ಸಾಲದ ಬಡ್ಡಿ ವ್ಯತ್ಯಾಸ ತಿಳಿಯುವುದು", "ಸುರಕ್ಷಿತ ಮತ್ತು ಭದ್ರತೆಯಿಲ್ಲದ ಸಾಲದ ಅರ್ಥ ತಿಳಿಯುವುದು"],
+            "explanation": "ಬ್ಯಾಂಕ್ ಮತ್ತು ಸಹಕಾರಿ ಸಂಘಗಳು ಕಡಿಮೆ ವಾರ್ಷಿಕ ಬಡ್ಡಿ (ಸುಮಾರು 7%-14%) ಮತ್ತು ಪಾರದರ್ಶಕ ರಸೀದಿ ನೀಡುತ್ತವೆ. ಖಾಸಗಿ ಸಾಲಗಾರರು ತಿಂಗಳಿಗೆ 3%-5% (ವರ್ಷಕ್ಕೆ 36%-60%) ಬಡ್ಡಿ ಪಡೆಯಬಹುದು.",
+            "rural_example": "₹40,000 ಸಾಲಕ್ಕೆ ತಿಂಗಳಿಗೆ 3% ಬಡ್ಡಿಯಾದರೆ ವರ್ಷಕ್ಕೆ ₹14,400 ಬಡ್ಡಿ ಕಟ್ಟಬೇಕಾಗುತ್ತದೆ; ಆದರೆ 9% ವಾರ್ಷಿಕ ಬ್ಯಾಂಕ್ ಸಾಲದಲ್ಲಿ ಬಡ್ಡಿ ತುಂಬಾ ಕಡಿಮೆ.",
+            "diagram_steps": ["ಸಾಲ ನಿಜಕ್ಕೂ ಅಗತ್ಯವೇ ಪರೀಕ್ಷಿಸಿ", "LoanLens ನಲ್ಲಿ ಒಟ್ಟು ವೆಚ್ಚ ನೋಡಿ", "ಷರತ್ತುಗಳನ್ನು ಓದಿ", "ಸುಗ್ಗಿಗೆ ತಕ್ಕಂತೆ ಕಂತು ಯೋಜಿಸಿ"],
+            "terms": [
+              {"term": "ಭದ್ರತಾ ಸಾಲ (Secured)", "definition": "ಭೂಮಿ, ಚಿನ್ನ ಅಥವಾ ಆಸ್ತಿಯ ಆಧಾರದ ಮೇಲೆ ನೀಡುವ ಸಾಲ."},
+              {"term": "ಭದ್ರತೆಯಿಲ್ಲದ ಸಾಲ", "definition": "ಆಧಾರವಿಲ್ಲದೆ ನೀಡುವ ಸಾಲ, ಇದರ ಬಡ್ಡಿ ಸಾಮಾನ್ಯವಾಗಿ ಹೆಚ್ಚು."}
+            ],
+            "practical_example": "ತಿಂಗಳ ಬಡ್ಡಿ ದರವನ್ನು 12 ರಿಂದ ಗುಣಿಸಿ ನಿಜವಾದ ವಾರ್ಷಿಕ ಬಡ್ಡಿ ತಿಳಿಯಿರಿ.",
+            "takeaways": ["ಮರುಪಾವತಿ ಸಾಮರ್ಥ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚು ಸಾಲ ಮಾಡಬೇಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "If someone charges 3% interest PER MONTH, what is the approximate yearly interest rate?",
+              "question_kn": "ತಿಂಗಳಿಗೆ 3% ಬಡ್ಡಿ ಎಂದರೆ ವಾರ್ಷಿಕ ಬಡ್ಡಿ ದರ ಸುಮಾರು ಎಷ್ಟಾಗುತ್ತದೆ?",
+              "options_en": ["36% per year", "3% per year", "12% per year"],
+              "options_kn": ["ವರ್ಷಕ್ಕೆ 36%", "ವರ್ಷಕ್ಕೆ 3%", "ವರ್ಷಕ್ಕೆ 12%"],
+              "correct_index": 0,
+              "explanation_en": "3% per month × 12 months = 36% per year, which is very expensive.",
+              "explanation_kn": "ತಿಂಗಳಿಗೆ 3% × 12 ತಿಂಗಳು = ವರ್ಷಕ್ಕೆ 36%, ಇದು ತುಂಬಾ ದುಬಾರಿ ಬಡ್ಡಿ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interest-rates-emi",
+      "order_index": 7,
+      "icon_name": "Percent",
+      "title_en": "Interest Rates and EMI",
+      "title_kn": "ಬಡ್ಡಿ ದರ ಮತ್ತು ಇಎಂಐ (EMI)",
+      "description_en": "Understand principal, reducing-balance EMI, fixed vs floating rates, and fees.",
+      "description_kn": "ಅಸಲು, ಇಎಂಐ ಲೆಕ್ಕಾಚಾರ, ಸ್ಥಿರ ಮತ್ತು ಬದಲಾಗುವ ಬಡ್ಡಿ ದರ ಹಾಗೂ ಶುಲ್ಕಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.",
+      "lessons": [
+        {
+          "slug": "loans-interest-emi",
+          "level": "Intermediate",
+          "is_remedial": false,
+          "content_en": {
+            "title": "How Interest Rates, Tenure & Processing Fees Shape Your EMI",
+            "intro": "Two loans of the same amount can have very different total costs.",
+            "objectives": ["Understand EMI components (Principal + Interest)", "Compare fixed vs floating interest rates", "See how tenure changes total interest"],
+            "explanation": "EMI is your regular payment. Longer tenure reduces the monthly EMI, making it easier each month, BUT increases total interest paid over the full period. Also check upfront processing fees before signing.",
+            "rural_example": "A ₹60,000 equipment loan at 11% for 12 months has ₹5,303 EMI (total interest ₹3,636). Stretching to 24 months lowers EMI to ₹2,796 but nearly doubles total interest to ₹7,114.",
+            "diagram_steps": ["Principal Borrowed", "Interest Rate + Tenure", "Monthly EMI", "Total Repayment + Fees = True Cost"],
+            "terms": [
+              {"term": "Fixed Rate", "definition": "Interest rate stays the same throughout the loan period."},
+              {"term": "Floating Rate", "definition": "Interest rate can change when market benchmark rates move."}
+            ],
+            "practical_example": "Use LoanLens to compare 2 offers side-by-side before accepting any loan.",
+            "takeaways": ["Compare Total Borrowing Cost, not just the monthly EMI."]
+          },
+          "content_kn": {
+            "title": "ಬಡ್ಡಿ ದರ, ಅವಧಿ ಮತ್ತು ಶುಲ್ಕಗಳು EMI ಮೇಲೆ ಹೇಗೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ",
+            "intro": "ಒಂದೇ ಮೊತ್ತದ ಎರಡು ಸಾಲಗಳ ಒಟ್ಟು ವೆಚ್ಚ ತುಂಬಾ ಭಿನ್ನವಾಗಿರಬಹುದು.",
+            "objectives": ["EMI ಯಲ್ಲಿ ಅಸಲು ಮತ್ತು ಬಡ್ಡಿ ಭಾಗ ತಿಳಿಯುವುದು", "ದೀರ್ಘ ಅವಧಿ ಒಟ್ಟು ಬಡ್ಡಿಯನ್ನು ಹೇಗೆ ಹೆಚ್ಚಿಸುತ್ತದೆ ಎಂದು ನೋಡುವುದು"],
+            "explanation": "ಸಾಲದ ಅವಧಿ ಹೆಚ್ಚಾದರೆ ತಿಂಗಳ EMI ಕಡಿಮೆಯಾಗುತ್ತದೆ, ಆದರೆ ಒಟ್ಟು ಕಟ್ಟುವ ಬಡ್ಡಿ ಹೆಚ್ಚಾಗುತ್ತದೆ. ಸಂಸ್ಕರಣಾ ಶುಲ್ಕವನ್ನೂ (Processing Fee) ಸೇರಿಸಿ ಒಟ್ಟು ವೆಚ್ಚ ನೋಡಬೇಕು.",
+            "rural_example": "₹60,000 ಸಾಲವನ್ನು 12 ತಿಂಗಳಿಗೆ ಪಡೆದರೆ ಕಡಿಮೆ ಬಡ್ಡಿ, 24 ತಿಂಗಳಿಗೆ ಪಡೆದರೆ ತಿಂಗಳ ಕಂತು ಕಡಿಮೆಯಾದರೂ ಒಟ್ಟು ಬಡ್ಡಿ ದುಪ್ಪಟ್ಟಾಗುತ್ತದೆ.",
+            "diagram_steps": ["ಸಾಲದ ಅಸಲು", "ಬಡ್ಡಿ ದರ + ಅವಧಿ", "ತಿಂಗಳ EMI", "ಒಟ್ಟು ಮರುಪಾವತಿ + ಶುಲ್ಕ = ನಿಜವಾದ ವೆಚ್ಚ"],
+            "terms": [
+              {"term": "ಸ್ಥಿರ ಬಡ್ಡಿ (Fixed)", "definition": "ಸಾಲದ ಸಂಪೂರ್ಣ ಅವಧಿಯಲ್ಲಿ ಬದಲಾಗದ ಬಡ್ಡಿ ದರ."},
+              {"term": "ಬದಲಾಗುವ ಬಡ್ಡಿ (Floating)", "definition": "ಮಾರುಕಟ್ಟೆಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುವ ಬಡ್ಡಿ ದರ."}
+            ],
+            "practical_example": "ಯಾವುದೇ ಸಾಲ ಪಡೆಯುವ ಮುನ್ನ LoanLens ನಲ್ಲಿ ಎರಡು ಆಫರ್‌ಗಳನ್ನು ಹೋಲಿಸಿ ನೋಡಿ.",
+            "takeaways": ["ತಿಂಗಳ ಕಂತು ಮಾತ್ರವಲ್ಲ, ಒಟ್ಟು ಸಾಲದ ವೆಚ್ಚವನ್ನು ನೋಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "If you increase loan repayment tenure from 12 months to 36 months at the same interest rate, what happens to TOTAL interest paid?",
+              "question_kn": "ಒಂದೇ ಬಡ್ಡಿ ದರದಲ್ಲಿ ಸಾಲದ ಅವಧಿಯನ್ನು 12 ತಿಂಗಳಿಂದ 36 ತಿಂಗಳಿಗೆ ಹೆಚ್ಚಿಸಿದರೆ ಒಟ್ಟು ಬಡ್ಡಿ ಏನಾಗುತ್ತದೆ?",
+              "options_en": ["Total interest increases", "Total interest decreases", "Total interest becomes zero"],
+              "options_kn": ["ಒಟ್ಟು ಬಡ್ಡಿ ಹೆಚ್ಚಾಗುತ್ತದೆ", "ಒಟ್ಟು ಬಡ್ಡಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ", "ಒಟ್ಟು ಬಡ್ಡಿ ಶೂನ್ಯವಾಗುತ್ತದೆ"],
+              "correct_index": 0,
+              "explanation_en": "Longer tenure means borrowing the money for more months, increasing total interest.",
+              "explanation_kn": "ಹೆಚ್ಚು ತಿಂಗಳು ಸಾಲ ಉಳಿಯುವುದರಿಂದ ಒಟ್ಟು ಬಡ್ಡಿ ಹೆಚ್ಚಾಗುತ್ತದೆ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "insurance-awareness",
+      "order_index": 8,
+      "icon_name": "Umbrella",
+      "title_en": "Insurance Awareness",
+      "title_kn": "ವಿಮಾ ಜಾಗೃತಿ",
+      "description_en": "Protect crops, health, and family income against unexpected disasters.",
+      "description_kn": "ಬೆಳೆ, ಆರೋಗ್ಯ ಮತ್ತು ಕುಟುಂಬದ ಆದಾಯವನ್ನು ಅನಿರೀಕ್ಷಿತ ನಷ್ಟಗಳಿಂದ ರಕ್ಷಿಸಿ.",
+      "lessons": [
+        {
+          "slug": "insurance-awareness",
+          "level": "Intermediate",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Crop, Health & Life Protection for Rural Families",
+            "intro": "One severe storm or hospital stay can wipe out years of savings—insurance shares that risk.",
+            "objectives": ["Know how crop insurance (PMFBY) works", "Understand low-cost accident and life insurance"],
+            "explanation": "Insurance is NOT an investment to double money—it is a shield. You pay a small premium so that if crop damage, accident, or hospitalisation occurs, the insurer helps cover the financial loss. Keep policy numbers and nominee details written safely.",
+            "rural_example": "Eligible farmers pay a small seasonal share under PMFBY before the cut-off date so drought or hailstorm losses do not force them into distress asset sales.",
+            "diagram_steps": ["Identify Key Risk (Crop / Health / Life)", "Verify Official Policy & Premium", "Update Nominee Details", "Store Policy Receipt Safely"],
+            "terms": [
+              {"term": "Premium", "definition": "Small regular amount paid to keep insurance coverage active."},
+              {"term": "Nominee", "definition": "Family member designated to receive claim support if needed."}
+            ],
+            "practical_example": "Always check policy expiry dates and keep bank passbook + Aadhaar updated for claim settlement.",
+            "takeaways": ["Insurance protects savings during major shocks; verify schemes on official portals."]
+          },
+          "content_kn": {
+            "title": "ಗ್ರಾಮೀಣ ಕುಟುಂಬಗಳಿಗೆ ಬೆಳೆ, ಆರೋಗ್ಯ ಮತ್ತು ಜೀವ ವಿಮೆ",
+            "intro": "ಒಂದು ದೊಡ್ಡ ಮಳೆ ನಷ್ಟ ಅಥವಾ ಆಸ್ಪತ್ರೆ ಬಿಲ್ ವರ್ಷಗಳ ಉಳಿತಾಯವನ್ನು ಕರಗಿಸಬಹುದು—ವಿಮೆ ಇದರಿಂದ ರಕ್ಷಿಸುತ್ತದೆ.",
+            "objectives": ["ಬೆಳೆ ವಿಮೆ (PMFBY) ಕಾರ್ಯವಿಧಾನ ತಿಳಿಯುವುದು", "ಕಡಿಮೆ ವೆಚ್ಚದ ಅಪಘಾತ ಮತ್ತು ಜೀವ ವಿಮೆ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು"],
+            "explanation": "ವಿಮೆ ಎಂದರೆ ಹಣ ದ್ವಿಗುಣಗೊಳಿಸುವ ಯೋಜನೆಯಲ್ಲ—ಇದು ಆಪತ್ತಿನ ವಿರುದ್ಧದ ರಕ್ಷಣಾ ಕವಚ. ಸಣ್ಣ ಪ್ರೀಮಿಯಂ ಕಟ್ಟಿ ದೊಡ್ಡ ನಷ್ಟದಿಂದ ಪಾರಾಗಬಹುದು. ಪಾಲಿಸಿ ಸಂಖ್ಯೆ ಮತ್ತು ನಾಮಿನಿ ವಿವರ ಬರೆದಿಡಿ.",
+            "rural_example": "PMFBY ಅಡಿಯಲ್ಲಿ ಸಣ್ಣ ಬೆಳೆ ವಿಮಾ ಕಂತು ಕಟ್ಟಿದರೆ, ಬರ ಅಥವಾ ಅಕಾಲಿಕ ಮಳೆಯಿಂದ ಬೆಳೆ ನಷ್ಟವಾದಾಗ ಆರ್ಥಿಕ ನೆರವು ಸಿಗುತ್ತದೆ.",
+            "diagram_steps": ["ಮುಖ್ಯ ಅಪಾಯ ಗುರುತಿಸಿ", "ಅಧಿಕೃತ ಪ್ರೀಮಿಯಂ ಪರಿಶೀಲಿಸಿ", "ನಾಮಿನಿ ಹೆಸರು ಸೇರಿಸಿ", "ರಸೀದಿ ಸುರಕ್ಷಿತವಾಗಿಡಿ"],
+            "terms": [
+              {"term": "ಪ್ರೀಮಿಯಂ (Premium)", "definition": "ವಿಮಾ ರಕ್ಷಣೆ ಪಡೆಯಲು ಕಟ್ಟುವ ನಿಯಮಿತ ಶುಲ್ಕ."},
+              {"term": "ನಾಮಿನಿ (Nominee)", "definition": "ಕ್ಲೇಮ್ ಹಣ ಪಡೆಯಲು ಹೆಸರಿಸಲಾದ ಕುಟುಂಬದ ಸದಸ್ಯ."}
+            ],
+            "practical_example": "ಪಾಲಿಸಿ ನವೀಕರಣ ದಿನಾಂಕ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ ಸರಿಯಾಗಿರುವಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+            "takeaways": ["ಅನಿರೀಕ್ಷಿತ ಆಘಾತಗಳಿಂದ ಉಳಿತಾಯ ಕಾಪಾಡಲು ವಿಮೆ ಸಹಾಯಕ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "What is the main purpose of crop or health insurance?",
+              "question_kn": "ಬೆಳೆ ಅಥವಾ ಆರೋಗ್ಯ ವಿಮೆಯ ಮುಖ್ಯ ಉದ್ದೇಶವೇನು?",
+              "options_en": ["To protect the family from huge unexpected losses", "To guarantee doubled cash returns", "To avoid opening a bank account"],
+              "options_kn": ["ಅನಿರೀಕ್ಷಿತ ದೊಡ್ಡ ನಷ್ಟಗಳಿಂದ ಕುಟುಂಬವನ್ನು ರಕ್ಷಿಸಲು", "ಹಣ ದ್ವಿಗುಣಗೊಳಿಸಲು", "ಬ್ಯಾಂಕ್ ಖಾತೆ ತಪ್ಪಿಸಲು"],
+              "correct_index": 0,
+              "explanation_en": "Insurance transfers major financial risk so a shock does not ruin household stability.",
+              "explanation_kn": "ವಿಮೆ ದೊಡ್ಡ ಆರ್ಥಿಕ ನಷ್ಟದ ಅಪಾಯದಿಂದ ಕುಟುಂಬವನ್ನು ರಕ್ಷಿಸುತ್ತದೆ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "government-financial-schemes",
+      "order_index": 9,
+      "icon_name": "Building2",
+      "title_en": "Government Financial Schemes",
+      "title_kn": "ಸರ್ಕಾರಿ ಹಣಕಾಸು ಯೋಜನೆಗಳು",
+      "description_en": "Explore PMJDY, PM-KISAN, KCC, and welfare schemes with official portals.",
+      "description_kn": "PMJDY, PM-KISAN, KCC ಮತ್ತು ರೈತ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳನ್ನು ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ ತಿಳಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "schemes-kcc-pmkisan",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Understanding PMJDY, PM-KISAN & Kisan Credit Card (KCC)",
+            "intro": "Government financial inclusion and farmer support schemes work directly through bank accounts.",
+            "objectives": ["Learn core purpose of PMJDY, PM-KISAN, and KCC", "Verify eligibility only via official .gov.in portals or banks"],
+            "explanation": "PMJDY enables basic zero-balance savings accounts. PM-KISAN provides direct income support instalments to eligible landholding farmer families as per official norms. KCC offers timely institutional agricultural credit. Always verify current eligibility on official portals (pmjdy.gov.in, pmkisan.gov.in) or your bank/CSC.",
+            "rural_example": "Checking beneficiary status directly on pmkisan.gov.in or at the village Gram Panchayat / CSC avoids paying unnecessary fees to fake agents.",
+            "diagram_steps": ["Check Official Criteria", "Keep Aadhaar, Land & Bank Passbook Ready", "Apply via Bank / CSC / Official Portal", "Track Status Without Middlemen"],
+            "terms": [{"term": "DBT", "definition": "Direct Benefit Transfer—government support sent straight to your bank account."}],
+            "practical_example": "Use Banking & Schemes -> SchemeBridge inside DHANADISHA for preliminary guidance.",
+            "takeaways": ["Never pay bribes or click unofficial WhatsApp links claiming instant scheme cash."]
+          },
+          "content_kn": {
+            "title": "PMJDY, PM-KISAN ಮತ್ತು ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC) ತಿಳುವಳಿಕೆ",
+            "intro": "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳ ನೆರವು ನೇರವಾಗಿ ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ತಲುಪುತ್ತದೆ.",
+            "objectives": ["PMJDY, PM-KISAN ಮತ್ತು KCC ಉದ್ದೇಶ ತಿಳಿಯುವುದು", "ಅಧಿಕೃತ ಜಾಲತಾಣಗಳ ಮೂಲಕ ಮಾತ್ರ ಅರ್ಹತೆ ಪರಿಶೀಲಿಸುವುದು"],
+            "explanation": "PMJDY ಶೂನ್ಯ ಬ್ಯಾಲೆನ್ಸ್ ಖಾತೆ ತೆರೆಯಲು ನೆರವಾಗುತ್ತದೆ. PM-KISAN ಅರ್ಹ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ನೇರ ಆದಾಯ ಬೆಂಬಲ ನೀಡುತ್ತದೆ. KCC ಕೃಷಿ ಸಾಲ ಒದಗಿಸುತ್ತದೆ. ಯಾವಾಗಲೂ ಅಧಿಕೃತ .gov.in ಪೋರ್ಟಲ್ ಅಥವಾ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ ವಿವರ ದೃಢಪಡಿಸಿ.",
+            "rural_example": "ನಕಲಿ ಏಜೆಂಟರಿಗೆ ಹಣ ನೀಡುವ ಬದಲು CSC ಕೇಂದ್ರ ಅಥವಾ pmkisan.gov.in ನಲ್ಲಿ ಸ್ಥಿತಿ ಪರಿಶೀಲಿಸಿ.",
+            "diagram_steps": ["ಅಧಿಕೃತ ನಿಯಮ ಪರಿಶೀಲಿಸಿ", "ಆಧಾರ್, ಪಹಣಿ ಮತ್ತು ಪಾಸ್‌ಬುಕ್ ಸಿದ್ಧವಿಡಿ", "ಬ್ಯಾಂಕ್ ಅಥವಾ CSC ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ", "ಮಧ್ಯವರ್ತಿಗಳಿಲ್ಲದೆ ಸ್ಥಿತಿ ನೋಡಿ"],
+            "terms": [{"term": "DBT", "definition": "ನೇರ ಲಾಭ ವರ್ಗಾವಣೆ—ಸಹಾಯಧನ ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಬರುವುದು."}],
+            "practical_example": "ಪ್ರಾಥಮಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ DHANADISHA ದ SchemeBridge ಬಳಸಿ.",
+            "takeaways": ["ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಬರುವ ನಕಲಿ ಯೋಜನೆ ಲಿಂಕ್‌ಗಳನ್ನು ನಂಬಬೇಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "Where should you verify your eligibility and application status for government farmer schemes?",
+              "question_kn": "ಸರ್ಕಾರಿ ರೈತ ಯೋಜನೆಗಳ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ಸ್ಥಿತಿಯನ್ನು ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬೇಕು?",
+              "options_en": ["Official .gov.in portals, bank branch, or authorised CSC", "Random forwarded WhatsApp links", "Unknown phone callers asking for OTP"],
+              "options_kn": ["ಅಧಿಕೃತ .gov.in ಪೋರ್ಟಲ್, ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ CSC", "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಬಂದ ಅನಾಮಧೇಯ ಲಿಂಕ್", "OTP ಕೇಳುವ ಅಪರಿಚಿತ ಕರೆ"],
+              "correct_index": 0,
+              "explanation_en": "Only official government portals, banks, or authorised CSCs provide verified scheme status.",
+              "explanation_kn": "ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್, ಬ್ಯಾಂಕ್ ಅಥವಾ CSC ಮೂಲಕ ಮಾತ್ರ ಪರಿಶೀಲಿಸಬೇಕು."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "digital-payments-upi",
+      "order_index": 10,
+      "icon_name": "Smartphone",
+      "title_en": "Digital Payments and UPI",
+      "title_kn": "ಡಿಜಿಟಲ್ ಪಾವತಿ ಮತ್ತು ಯುಪಿಐ (UPI)",
+      "description_en": "Use UPI, NEFT, IMPS, and QR codes safely without falling for PIN traps.",
+      "description_kn": "UPI, NEFT, IMPS ಮತ್ತು QR ಕೋಡ್‌ಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿ ಬಳಸುವ ವಿಧಾನ ಕಲಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "digital-payments-upi",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Golden Rules of UPI, QR Codes & Bank Transfers",
+            "intro": "Digital payments save travel time to the bank when used carefully.",
+            "objectives": ["Verify recipient name before paying", "Know that receiving money NEVER needs a UPI PIN"],
+            "explanation": "UPI transfers money instantly 24×7. NEFT and IMPS are bank transfer methods in mobile/internet banking (RTGS is for large transfers, usually ₹2 lakh+). Before pressing Pay, always read the verified receiver name on screen and double-check the rupee amount.",
+            "rural_example": "A dairy farmer receives ₹3,400 from the milk collection centre via UPI—she sees the SMS credit without entering any PIN.",
+            "diagram_steps": ["Scan Merchant QR or Enter UPI ID", "Check Receiver Name Carefully", "Confirm Amount", "Enter UPI PIN ONLY to Send"],
+            "terms": [{"term": "UPI PIN", "definition": "4 or 6 digit secret code entered ONLY when money leaves your account."}],
+            "practical_example": "If someone sends a 'Collect Request' claiming you won money, DECLINE it immediately.",
+            "takeaways": ["PIN is ONLY for sending money, never for receiving."]
+          },
+          "content_kn": {
+            "title": "UPI, QR ಕೋಡ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯ ಚಿನ್ನದ ನಿಯಮಗಳು",
+            "intro": "ಜಾಗರೂಕತೆಯಿಂದ ಬಳಸಿದರೆ ಡಿಜಿಟಲ್ ಪಾವತಿ ಬ್ಯಾಂಕ್ ಓಡಾಟ ಮತ್ತು ಸಮಯವನ್ನು ಉಳಿಸುತ್ತದೆ.",
+            "objectives": ["ಪಾವತಿಸುವ ಮುನ್ನ ಸ್ವೀಕರಿಸುವವರ ಹೆಸರು ಖಚಿತಪಡಿಸಿಕೊಳ್ಳುವುದು", "ಹಣ ಪಡೆಯಲು UPI PIN ಬೇಡ ಎಂಬುದನ್ನು ನೆನಪಿಡುವುದು"],
+            "explanation": "UPI ದಿನದ 24 ಗಂಟೆಯೂ ತಕ್ಷಣ ಹಣ ಕಳುಹಿಸುತ್ತದೆ. NEFT ಮತ್ತು IMPS ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆ ವಿಧಾನಗಳು. ಹಣ ಕಳುಹಿಸುವ ಮುನ್ನ ಪರದೆಯ ಮೇಲಿನ ಹೆಸರು ಮತ್ತು ಮೊತ್ತವನ್ನು ಎರಡು ಬಾರಿ ಪರಿಶೀಲಿಸಿ.",
+            "rural_example": "ಹಾಲು ಸಂಗ್ರಹಣಾ ಕೇಂದ್ರದಿಂದ ₹3,400 ಬಂದಾಗ ರೈತ ಮಹಿಳೆ ಯಾವುದೇ PIN ಹಾಕದೆಯೇ ಹಣ ಪಡೆದರು.",
+            "diagram_steps": ["QR ಸ್ಕ್ಯಾನ್ ಮಾಡಿ", "ಹೆಸರು ಪರಿಶೀಲಿಸಿ", "ಮೊತ್ತ ಖಚಿತಪಡಿಸಿ", "ಹಣ ಕಳುಹಿಸಲು ಮಾತ್ರ PIN ಹಾಕಿ"],
+            "terms": [{"term": "UPI PIN", "definition": "ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಳುಹಿಸುವಾಗ ಮಾತ್ರ ಹಾಕುವ ರಹಸ್ಯ ಕೋಡ್."}],
+            "practical_example": "ಹಣ ಸಿಗುತ್ತದೆ ಎಂದು ಬಂದ 'Collect Request' ಅನ್ನು ತಕ್ಷಣ ತಿರಸ್ಕರಿಸಿ.",
+            "takeaways": ["ಹಣ ಪಡೆಯಲು ಎಂದಿಗೂ UPI PIN ಹಾಕಬೇಡಿ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "A buyer says 'I am sending ₹2,000 for your crops—enter your UPI PIN to receive it.' What should you do?",
+              "question_kn": "ಖರೀದಿದಾರರು 'ನಿಮ್ಮ ಬೆಳೆಗೆ ₹2,000 ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ, ಹಣ ಪಡೆಯಲು UPI PIN ಹಾಕಿ' ಎಂದರೆ ಏನು ಮಾಡಬೇಕು?",
+              "options_en": ["Refuse immediately—PIN is only for sending money", "Enter the PIN quickly", "Share the PIN over phone"],
+              "options_kn": ["ತಕ್ಷಣ ನಿರಾಕರಿಸಿ—ಹಣ ಕಳುಹಿಸಲು ಮಾತ್ರ PIN ಬೇಕು", "ತಕ್ಷಣ PIN ಹಾಕಿ", "ಫೋನ್‌ನಲ್ಲಿ PIN ಹೇಳಿ"],
+              "correct_index": 0,
+              "explanation_en": "Entering a UPI PIN sends money OUT of your account; receiving money requires zero PIN.",
+              "explanation_kn": "UPI PIN ಹಾಕಿದರೆ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ಹಣ ಕಡಿತವಾಗುತ್ತದೆ; ಹಣ ಬರಲು PIN ಬೇಕಿಲ್ಲ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "financial-fraud-awareness",
+      "order_index": 11,
+      "icon_name": "ShieldAlert",
+      "title_en": "Financial Fraud Awareness",
+      "title_kn": "ಹಣಕಾಸು ವಂಚನೆ ಜಾಗೃತಿ",
+      "description_en": "Spot OTP scams, fake bank calls, phishing links, and report via helpline 1930.",
+      "description_kn": "OTP ವಂಚನೆ, ನಕಲಿ ಬ್ಯಾಂಕ್ ಕರೆ, ಫಿಶಿಂಗ್ ಲಿಂಕ್ ಗುರುತಿಸಿ 1930 ಮೂಲಕ ದೂರು ನೀಡುವುದನ್ನು ಕಲಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "financial-fraud-awareness",
+          "level": "Beginner",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Stopping OTP Scams, Fake KYC Calls & Phishing Links",
+            "intro": "Scammers use fear and greed to steal money in seconds—awareness is your best shield.",
+            "objectives": ["Recognise the 5 biggest fraud tricks", "Know how to report suspected cyber fraud in India (1930)"],
+            "explanation": "Never share OTP, ATM PIN, CVV, or net-banking password. Ignore SMS threats about KYC expiry or power disconnection containing unknown links. If money is fraudulently debited, act fast: call India cybercrime helpline 1930 or report at cybercrime.gov.in (verify current official contact details) and inform your bank.",
+            "rural_example": "Raju got a call saying 'Your PM-KISAN refund of ₹6,000 is ready, tell me the OTP on your phone.' Raju hung up immediately and saved his savings.",
+            "diagram_steps": ["Pause & Stay Calm", "Never Share OTP/PIN", "Delete Unknown Links", "Verify With Bank Branch / Report 1930"],
+            "terms": [
+              {"term": "Phishing", "definition": "Fake messages or websites pretending to be trusted banks to steal credentials."},
+              {"term": "OTP", "definition": "One-Time Password—like the key to your bank vault; never share it."}
+            ],
+            "practical_example": "Use FraudShield inside DHANADISHA to inspect suspicious SMS text before reacting.",
+            "takeaways": ["Real banks NEVER ask for OTP or PIN over phone, SMS, or WhatsApp."]
+          },
+          "content_kn": {
+            "title": "OTP ವಂಚನೆ, ನಕಲಿ KYC ಕರೆ ಮತ್ತು ಫಿಶಿಂಗ್ ಲಿಂಕ್ ತಡೆಗಟ್ಟುವುದು",
+            "intro": "ವಂಚಕರು ಭಯ ಅಥವಾ ಆಸೆಯನ್ನು ತೋರಿಸಿ ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಹಣ ಕದಿಯುತ್ತಾರೆ—ಜಾಗೃತಿಯೇ ನಿಮ್ಮ ರಕ್ಷಣೆ.",
+            "objectives": ["ಪ್ರಮುಖ ವಂಚನೆ ತಂತ್ರಗಳನ್ನು ಗುರುತಿಸುವುದು", "ಸೈಬರ್ ಸಹಾಯವಾಣಿ 1930 ಬಳಕೆ ತಿಳಿಯುವುದು"],
+            "explanation": "OTP, ATM PIN, CVV ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್ ಯಾರಿಗೂ ನೀಡಬೇಡಿ. KYC ಮುಗಿದಿದೆ ಅಥವಾ ವಿದ್ಯುತ್ ಕಡಿತವಾಗುತ್ತದೆ ಎಂಬ ನಕಲಿ ಲಿಂಕ್ ಒತ್ತಬೇಡಿ. ವಂಚನೆ ನಡೆದರೆ ತಕ್ಷಣ 1930 ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ cybercrime.gov.in ನಲ್ಲಿ ದೂರು ದಾಖಲಿಸಿ (ಅಧಿಕೃತ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ).",
+            "rural_example": "'PM-KISAN ಹಣ ಬರಲು OTP ಹೇಳಿ' ಎಂದು ಕರೆ ಬಂದಾಗ ರಾಜು ತಕ್ಷಣ ಕರೆ ಕಡಿತಗೊಳಿಸಿ ತನ್ನ ಉಳಿತಾಯವನ್ನು ಉಳಿಸಿಕೊಂಡರು.",
+            "diagram_steps": ["ಒಂದು ಕ್ಷಣ ನಿಲ್ಲಿರಿ", "OTP/PIN ಹಂಚಬೇಡಿ", "ಅಪರಿಚಿತ ಲಿಂಕ್ ಒತ್ತಬೇಡಿ", "ಬ್ಯಾಂಕ್ ಶಾಖೆ / 1930 ಗೆ ತಿಳಿಸಿ"],
+            "terms": [{"term": "OTP", "definition": "ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಖಾತೆಯ ಬೀಗದ ಕೈ ಇದ್ದಂತೆ—ಯಾರಿಗೂ ಹೇಳಬೇಡಿ."}],
+            "practical_example": "ಯಾವುದೇ ಅನುಮಾನಾಸ್ಪದ ಸಂದೇಶ ಬಂದರೆ DHANADISHA ದ FraudShield ನಲ್ಲಿ ಪರೀಕ್ಷಿಸಿ.",
+            "takeaways": ["ನಿಜವಾದ ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ಎಂದಿಗೂ OTP ಅಥವಾ PIN ಕೇಳುವುದಿಲ್ಲ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "Which official helpline number in India assists with reporting financial cyber fraud immediately?",
+              "question_kn": "ಭಾರತದಲ್ಲಿ ಹಣಕಾಸು ಸೈಬರ್ ವಂಚನೆ ದೂರು ನೀಡಲು ತಕ್ಷಣ ನೆರವಾಗುವ ಅಧಿಕೃತ ಸಹಾಯವಾಣಿ ಸಂಖ್ಯೆ ಯಾವುದು?",
+              "options_en": ["1930", "1000", "9999"],
+              "options_kn": ["1930", "1000", "9999"],
+              "correct_index": 0,
+              "explanation_en": "1930 is the national cybercrime helpline in India (always verify current official details on cybercrime.gov.in).",
+              "explanation_kn": "1930 ಭಾರತದ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿಯಾಗಿದೆ (cybercrime.gov.in ನಲ್ಲಿ ವಿವರ ಪರಿಶೀಲಿಸಿ)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "investment-basics",
+      "order_index": 12,
+      "icon_name": "TrendingUp",
+      "title_en": "Investment Basics",
+      "title_kn": "ಹೂಡಿಕೆಯ ಮೂಲಭೂತ ಅಂಶಗಳು",
+      "description_en": "Understand safe deposits, inflation, compound growth, and spotting fake return traps.",
+      "description_kn": "ಸುರಕ್ಷಿತ ಠೇವಣಿಗಳು, ಹಣದುಬ್ಬರ, ಚಕ್ರಬಡ್ಡಿ ಮತ್ತು ನಕಲಿ ಹೂಡಿಕೆ ಜಾಲಗಳ ಬಗ್ಗೆ ತಿಳಿಯಿರಿ.",
+      "lessons": [
+        {
+          "slug": "investment-basics",
+          "level": "Advanced",
+          "is_remedial": false,
+          "content_en": {
+            "title": "Safe Long-Term Growth vs 'Double-Your-Money' Traps",
+            "intro": "Real wealth grows steadily over years—anyone promising to double money in months is taking huge risk or running a scam.",
+            "objectives": ["Understand Fixed Deposits (FD), Recurring Deposits (RD), and Post Office schemes", "Spot unrealistic return promises"],
+            "explanation": "Before investing, keep your emergency fund safe first. Bank Recurring Deposits (RD) let you deposit a fixed amount monthly at known interest, and Fixed Deposits (FD) hold lump-sum harvest surpluses safely. Avoid unregistered chit schemes or apps promising 5%–10% profit per month.",
+            "rural_example": "Putting ₹1,000/month into a 12-month bank RD builds ₹12,000 principal plus modest safe bank interest—with zero risk of disappearing agents.",
+            "diagram_steps": ["Step 1: Build Emergency Fund", "Step 2: Clear High-Interest Debt", "Step 3: Use Safe Bank RD/FD or Regulated Schemes", "Step 4: Reject Guaranteed High-Return Apps"],
+            "terms": [
+              {"term": "Recurring Deposit (RD)", "definition": "A safe bank or post office plan where you save a fixed amount every month."},
+              {"term": "Ponzi / Scam Scheme", "definition": "Fraudulent scheme promising unusually high guaranteed returns."}
+            ],
+            "practical_example": "Beware any scheme promising 'Double money in 6 months'—regulated banks never promise such returns.",
+            "takeaways": ["Safety of your principal comes before chasing big returns."]
+          },
+          "content_kn": {
+            "title": "ಸುರಕ್ಷಿತ ದೀರ್ಘಾವಧಿ ಬೆಳವಣಿಗೆ ಮತ್ತು 'ಹಣ ದ್ವಿಗುಣ' ಮೋಸದ ಜಾಲ",
+            "intro": "ನಿಜವಾದ ಆರ್ಥಿಕ ಬೆಳವಣಿಗೆ ನಿಧಾನವಾಗಿ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ಆಗುತ್ತದೆ—ತಿಂಗಳಲ್ಲೇ ಹಣ ದ್ವಿಗುಣ ಮಾಡುವ ಭರವಸೆಗಳು ವಂಚನೆಯಾಗಿರುತ್ತವೆ.",
+            "objectives": ["ಬ್ಯಾಂಕ್ RD, FD ಮತ್ತು ಅಂಚೆ ಕಚೇರಿ ಯೋಜನೆಗಳನ್ನು ತಿಳಿಯುವುದು", "ಅವಾಸ್ತವಿಕ ಲಾಭದ ಆಮಿಷಗಳನ್ನು ಗುರುತಿಸುವುದು"],
+            "explanation": "ಹೂಡಿಕೆ ಮಾಡುವ ಮುನ್ನ ತುರ್ತು ನಿಧಿ ಸಿದ್ಧವಿರಲಿ. ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯ RD (ಆವರ್ತಿತ ಠೇವಣಿ) ಯಲ್ಲಿ ಪ್ರತಿ ತಿಂಗಳು ಸಣ್ಣ ಹಣ ಉಳಿಸಬಹುದು. ತಿಂಗಳಿಗೆ 5%-10% ಲಾಭ ಕೊಡುತ್ತೇವೆ ಎನ್ನುವ ನೋಂದಣಿಯಿಲ್ಲದ ಆ್ಯಪ್ ಅಥವಾ ಯೋಜನೆಗಳಿಂದ ದೂರವಿರಿ.",
+            "rural_example": "ತಿಂಗಳಿಗೆ ₹1,000 ಬ್ಯಾಂಕ್ RD ಯಲ್ಲಿಟ್ಟರೆ ವರ್ಷಕ್ಕೆ ₹12,000 ಜೊತೆಗೆ ಸುರಕ್ಷಿತ ಬ್ಯಾಂಕ್ ಬಡ್ಡಿ ಸಿಗುತ್ತದೆ.",
+            "diagram_steps": ["ಹಂತ 1: ತುರ್ತು ನಿಧಿ", "ಹಂತ 2: ದುಬಾರಿ ಸಾಲ ತೀರಿಸಿ", "ಹಂತ 3: ಸುರಕ್ಷಿತ ಬ್ಯಾಂಕ್ RD/FD", "ಹಂತ 4: ನಕಲಿ ಆ್ಯಪ್ ತಿರಸ್ಕರಿಸಿ"],
+            "terms": [
+              {"term": "RD (ಆವರ್ತಿತ ಠೇವಣಿ)", "definition": "ಪ್ರತಿ ತಿಂಗಳು ನಿಗದಿತ ಮೊತ್ತ ಉಳಿಸುವ ಸುರಕ್ಷಿತ ಬ್ಯಾಂಕ್/ಅಂಚೆ ಯೋಜನೆ."}
+            ],
+            "practical_example": "'6 ತಿಂಗಳಲ್ಲಿ ಹಣ ಡಬಲ್' ಎನ್ನುವ ಯಾವುದೇ ಯೋಜನೆಯನ್ನು ನಂಬಬೇಡಿ.",
+            "takeaways": ["ಅತಿಯಾದ ಲಾಭದ ಆಸೆಗಿಂತ ಅಸಲು ಹಣದ ಸುರಕ್ಷತೆ ಮುಖ್ಯ."]
+          },
+          "quiz_questions": [
+            {
+              "question_en": "An unregistered app promises '20% guaranteed profit every month'. What is the safest response?",
+              "question_kn": "ನೋಂದಣಿಯಿಲ್ಲದ ಆ್ಯಪ್ 'ಪ್ರತಿ ತಿಂಗಳು 20% ಖಚಿತ ಲಾಭ' ನೀಡುವುದಾಗಿ ಹೇಳಿದರೆ ಸುರಕ್ಷಿತ ಕ್ರಮ ಯಾವುದು?",
+              "options_en": ["Avoid it—no legitimate regulated deposit offers guaranteed 20% monthly returns", "Invest all harvest money immediately", "Borrow from friends to invest more"],
+              "options_kn": ["ದೂರವಿರಿ—ಯಾವುದೇ ನಿಯಂತ್ರಿತ ಬ್ಯಾಂಕ್ ತಿಂಗಳಿಗೆ 20% ಖಚಿತ ಲಾಭ ನೀಡುವುದಿಲ್ಲ", "ಎಲ್ಲಾ ಬೆಳೆ ಹಣ ಹೂಡಿಕೆ ಮಾಡಿ", "ಸ್ನೇಹಿತರಿಂದ ಸಾಲ ಪಡೆದು ಹಾಕಿ"],
+              "correct_index": 0,
+              "explanation_en": "Unusually high 'guaranteed' returns are the hallmark of financial fraud schemes.",
+              "explanation_kn": "ಅಸಹಜವಾಗಿ ಹೆಚ್ಚಿನ ಖಚಿತ ಲಾಭದ ಭರವಸೆ ವಂಚನೆಯ ಮುಖ್ಯ ಲಕ್ಷಣವಾಗಿದೆ."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
